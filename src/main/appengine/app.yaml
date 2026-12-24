@@ -1,5 +1,7 @@
 runtime: java25
 entrypoint: java -jar trade-all.jar
+automatic_scaling:
+  max_concurrent_requests: 20
 handlers:
   - url: /.*
     secure: always
